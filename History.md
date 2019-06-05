@@ -18,7 +18,7 @@
 - Create and update [README](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/master/README.md)
 - Make our [static page](https://19-1-skku-oss.github.io/2019-1-OSS-L5/)
 ### Commit
-- master
+- [master](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/master)
   - Create README.md _by_ `박경연`
   - Update README.md _by_ `김홍빈` `민세원` `박경연` `이영우`
   - Clone fzf _by_ `박경연`

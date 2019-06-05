@@ -1,4 +1,4 @@
-# Welcome to the 2019-1-OSS-L5 wiki!
+# Welcome to the 2019-1-OSS-L5 Wiki!
 
 ## Team Members
 

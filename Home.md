@@ -7,17 +7,17 @@
 - Email: [contestpark@naver.com](contestpark@naver.com)
 - Github ID: [contestpark](https://github.com/contestpark)
 
-### 김홍빈
+### 김홍빈(팀원)
 - Student Number: 2017311983
 - Email: [dtb05045@gmail.com](dtb05045@gmail.com)
 - Github ID: [HongBeenKim](https://github.com/HongBeenKim)
 
-### 이영우
+### 이영우(팀원)
 - Student Number: 2013314600
 - Email: [duddn311@gmail.com](duddn311@gmail.com)
 - Github ID: [duddn311](https://github.com/duddn311)
 
-### 민세원
+### 민세원(팀원)
 - Student Number: 2015310422
 - Email: [minsw08@gmail.com](minsw08@gmail.com)
 - Github ID: [minSW](https://github.com/minSW)

@@ -23,10 +23,11 @@
 ## May 15 - May 21
 ### Main Activity
 - Study Go Lang
-- Upload the project
+- Upload the project(clone)
 - Understand the project
 ### Commit
-### Created Issues
+### README
+- Update README
 ### Wiki
 ### Static Page
 
@@ -36,7 +37,6 @@
 ### Main Activity
 ### Commit
 ### Created Issues
-### README
 ### Wiki
 ### Static Page
 - Change the jekyll theme
@@ -47,8 +47,6 @@
 ### Main Activity
 - Make color picker on Mac
 ### Commit
-### Created Issues
-### README
 ### Wiki
 ### Static Page
 - Change the configuration
@@ -62,8 +60,13 @@
 ### Main Activity
 ### Commit
 ### Created Issues
-### README
+- [add new color](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/1)
+- [Implement the 'github.io' static page for project](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/2)
+- [Translate 'fzf' user guide](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/3)
+- [go-astilectron-bundler do not work on Ubuntu 18.04](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/5)
 ### Wiki
+- Updated wiki for New Scheme
+- Add some example pictures
 ### Static Page
 - Remove fzf submodule
 - Upload a color scheme post

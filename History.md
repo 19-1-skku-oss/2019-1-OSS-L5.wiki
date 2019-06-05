@@ -36,7 +36,6 @@
 ## May 22 - May 28
 ### Main Activity
 ### Commit
-### Created Issues
 ### Wiki
 ### Static Page
 - Change the jekyll theme
@@ -58,17 +57,19 @@
 
 ## Jun 1 - Jun 4
 ### Main Activity
+- Add color picker
+- Add new color scheme
 ### Commit
 ### Created Issues
-- [add new color](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/1)
-- [Implement the 'github.io' static page for project](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/2)
-- [Translate 'fzf' user guide](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/3)
-- [go-astilectron-bundler do not work on Ubuntu 18.04](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/5)
+- [add new color](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/1) _by_ `박경연`
+- [Implement the 'github.io' static page for project](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/2) _by_ `민세원`
+- [Translate 'fzf' user guide](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/3) _by_ `민세원`
+- [go-astilectron-bundler do not work on Ubuntu 18.04](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/5) _by_ `박경연`
 ### Wiki
-- Updated wiki for New Scheme
-- Add some example pictures
+- Make and update wiki page for New Scheme _by_ `박경연`
+- Add some example pictures _by_ `박경연`
 ### Static Page
-- Remove fzf submodule
-- Upload a color scheme post
+- Remove fzf submodule _by_ `민세원`
+- Upload a color scheme post _by_ `민세원`
 
 ## Jun 5 - 

@@ -1,16 +1,37 @@
 # History of the project
 
+### Activity
+### Commit
+### Created issues
+### README
+### Wiki
+### Static Page
+이 순서로 작성해 주세요!
+
+***
+
+
+
+
 ## Apr 7 - May 13
-- deciding project
+### Activity
+- Decide project
+- Make our page
 
 
 ## May 14 - May 20
 ### Activity
-- study Go Lang
+- Study Go Lang
 - Understand project
 
+### README
+- Make README
 ### Commit
-### Update Wiki
+### Created issues
+### Wiki
+### Static Page
+
+
 
 ## May 21 - May 27
 

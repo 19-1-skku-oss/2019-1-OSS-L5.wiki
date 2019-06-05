@@ -5,8 +5,12 @@
 
 
 ## May 14 - May 20
+### Activity
 - study Go Lang
 - Understand project
+
+### Commit
+### Update Wiki
 
 ## May 21 - May 27
 

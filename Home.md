@@ -12,12 +12,12 @@
 - Email: [dtb05045@gmail.com](mailto:dtb05045@gmail.com)
 - Github ID: [HongBeenKim](https://github.com/HongBeenKim)
 
-### 이영우(팀원)
-- Student Number: 2013314600
-- Email: [duddn311@gmail.com](mailto:duddn311@gmail.com)
-- Github ID: [duddn311](https://github.com/duddn311)
-
 ### 민세원(팀원)
 - Student Number: 2015310422
 - Email: [minsw08@gmail.com](mailto:minsw08@gmail.com)
 - Github ID: [minSW](https://github.com/minSW)
+
+### 이영우(팀원)
+- Student Number: 2013314600
+- Email: [duddn311@gmail.com](mailto:duddn311@gmail.com)
+- Github ID: [duddn311](https://github.com/duddn311)

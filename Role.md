@@ -1,1 +1,16 @@
 # Role of each team member
+### 박경연(팀장) _ [contestpark](https://github.com/contestpark)
+- 
+
+### 김홍빈(팀원) _ [HongBeenKim](https://github.com/HongBeenKim)
+- 
+
+### 민세원(팀원) _ [minSW](https://github.com/minSW)
+- 주제 및 프로젝트 기여 아이디어 제시 : "**fzf** 서브 프로젝트 개념의 *Color Scheme Maker* 제작"
+- Mac OS에서 fzf 기능 테스트 및 오류 검출 
+- Github 정적 페이지 구성 & 메인, 소개 페이지 작성 (Branch : *gh_pages*)
+- fzf 'Color Scheme' 번역
+- fzf Web Color Picker 구현 : GUI제작을 위해 html로 single view 구현 (Branch : *add_minicolors*)
+
+### 이영우(팀원) _ [duddn311](https://github.com/duddn311)
+-

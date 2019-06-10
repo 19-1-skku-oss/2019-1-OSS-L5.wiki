@@ -1,6 +1,6 @@
-## New color schemes (256-colors)
+# New color schemes (256-colors)
 
-### Quite light
+## Quite light
 ![](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/new_scheme/picture/quiet_light.png?raw=true)
 ```sh
 export FZF_DEFAULT_OPTS='
@@ -9,7 +9,7 @@ export FZF_DEFAULT_OPTS='
 '
 ```
 
-### Monokai dimmend
+## Monokai dimmend
 ![](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/new_scheme/picture/monokai_dimmend.png?raw=true)
 ```sh
 export FZF_DEFAULT_OPTS='
@@ -18,7 +18,7 @@ export FZF_DEFAULT_OPTS='
 '
 ```
 
-### Light
+## Light
 ![](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/new_scheme/picture/light.png?raw=true)
 ```sh
 export FZF_DEFAULT_OPTS='
@@ -27,7 +27,7 @@ export FZF_DEFAULT_OPTS='
 '
 ```
 
-### Light+
+## Light+
 ![](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/new_scheme/picture/light+.png?raw=true)
 ```sh
 export FZF_DEFAULT_OPTS='
@@ -36,7 +36,7 @@ export FZF_DEFAULT_OPTS='
 '
 ```
 
-### Kimbie dark
+## Kimbie dark
 ![](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/new_scheme/picture/kimbie_dark.png?raw=true)
 ```sh
 export FZF_DEFAULT_OPTS='
@@ -45,7 +45,7 @@ export FZF_DEFAULT_OPTS='
 '
 ```
 
-### High contrast
+## High contrast
 ![](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/new_scheme/picture/hight_contrast.png?raw=true)
 ```sh
 export FZF_DEFAULT_OPTS='
@@ -54,7 +54,7 @@ export FZF_DEFAULT_OPTS='
 '
 ```
 
-### Dark
+## Dark
 ![](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/new_scheme/picture/dark.png?raw=true)
 ```sh
 export FZF_DEFAULT_OPTS='
@@ -63,7 +63,7 @@ export FZF_DEFAULT_OPTS='
 '
 ```
 
-### Dark+
+## Dark+
 ![](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/new_scheme/picture/dark+.png?raw=true)
 ```sh
 export FZF_DEFAULT_OPTS='
@@ -72,7 +72,7 @@ export FZF_DEFAULT_OPTS='
 '
 ```
 
-### Abyss
+## Abyss
 ![](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/new_scheme/picture/abyss.png?raw=true)
 ```sh
 export FZF_DEFAULT_OPTS='

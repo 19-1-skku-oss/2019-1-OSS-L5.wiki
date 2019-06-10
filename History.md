@@ -90,6 +90,8 @@
   - Get activate GUI buttons(works properly)
 ### Commit
 - [`master`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/master)
+  - Merge pull request #8 from 19-1-skku-oss/add_minicolors _by_ `민세원`
+  - Merge pull request #11 from 19-1-skku-oss/gui_skeleton_mac _by_ `박경연`
 - [`gui_skeleton_mac`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gui_skeleton_mac) **_>> merged (Jun 9)_**
   - Bundler testing _by_ `김홍빈`
   - Modified introducing team member _by_ `박경연`

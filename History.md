@@ -56,7 +56,7 @@
 
 ## Jun 1 - Jun 4
 ### Main Activity
-- Add color picker GUI on Mac using go-astilectron-bundler
+- Add a example(calculator) on Mac using go-astilectron-bundler
 - Add new color scheme
 ### Commit
 - [master](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/master)
@@ -70,10 +70,9 @@
 - [gh_pages](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gh-pages)
   - Remove fzf submodule _by_ `민세원`
   - Upload a color scheme post _by_ `민세원`
-- [new_scheme](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/new_scheme)
+- [new_scheme](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/new_scheme) **_>> merged_**
   - Add picture _by_ `박경연`
   - Update tui.go _by_ `박경연`
-
 ### Created Issues
 - [add new color](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/1) _by_ `박경연`
 - [Implement the 'github.io' static page for project](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/2) _by_ `민세원`
@@ -86,4 +85,29 @@
 - Remove fzf submodule _by_ `민세원`
 - Upload a [color scheme post](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/06/04/color-schemes.html) _by_ `민세원`
 
-## Jun 5 - 
+
+## Jun 5 - Jun 9
+### Main Activity
+- Add Color picker on Mac, Ubuntu
+  - Make Color picker using html
+  - Connect html and astilectron
+  - Get activate GUI buttons(works properly)
+### Commit
+- [master](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/master)
+- [gui_skeleton_mac](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gui_skeleton_mac) **_>> merged_**
+- [add_minicolor](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/add_minicolors) **_>> merged_**
+- [bind_gui](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/bind_gui)
+- [apply_function](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/apply_function)
+### Created Issues
+- [Modified some structure of html color picker(branch: add-minicolors)](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/6) _by_ `박경연`
+- [Implement view of fzf color picker gui](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/7) _by_ `민세원`
+- [Implement go-astilectron gui](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/9) _by_ `민세원`
+- [how to build astilectron-bundler in Ubuntu](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/10) _by_ `박경연`
+### README
+- Update README _by_ `박경연`
+### Wiki
+- Make and update wiki page for [History](https://github.com/19-1-skku-oss/2019-1-OSS-L5/wiki/History) _by_ `민세원` `박경연`
+- Make and update wiki page for [Role](https://github.com/19-1-skku-oss/2019-1-OSS-L5/wiki/Role) _by_ `박경연`
+
+
+## Jun 10 - Jun 12

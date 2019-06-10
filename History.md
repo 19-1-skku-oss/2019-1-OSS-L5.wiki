@@ -145,12 +145,23 @@
 
 ## Jun 10 - Jun 11
 ### Main Activity
+- Modify environment variable to execute everywhere
+- Organize [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/master/README.md)
+- Organize [Wiki](https://github.com/19-1-skku-oss/2019-1-OSS-L5/wiki)
+- Organize [Static page](https://19-1-skku-oss.github.io/2019-1-OSS-L5/)
+- Organize `branch`
+- Prepare presentation
 ### Commit
 ### Created Issues
 ### README
+- Update [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/master/README.md) _by_ `박경연`
 ### Wiki
+- Update wiki page for [History](https://github.com/19-1-skku-oss/2019-1-OSS-L5/wiki/History) _by_ `박경연`
+- Update wiki page for [Role](https://github.com/19-1-skku-oss/2019-1-OSS-L5/wiki/Role) _by_ `김홍빈` `민세원` `박경연`
 ### Static Page
-
+- Modified post [Introduction](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/05/28/introduction.html)
+- Add post [fzf - Color Schemes added](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/06/04/new-schemes.html)
+- Add post [fzf - Color Picker GUI](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/06/11/color-picker-gui.html)
 
 ***
 _This document is edited by `박경연`_

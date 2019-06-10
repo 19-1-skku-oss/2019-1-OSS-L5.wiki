@@ -55,7 +55,7 @@
 - [`master`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/master)
   - Add picture _by_ `박경연`
   - Update tui.go _by_ `박경연`
-  - Merge pull request #4 from 19-1-skku-oss/new_scheme _by_ `박경연`
+  - Merge pull request [#4](https://github.com/19-1-skku-oss/2019-1-OSS-L5/pull/4) from 19-1-skku-oss/new_scheme _by_ `박경연`
 - [`gui_skeleton_mac`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gui_skeleton_mac)
   - Add gitignore _by_ `김홍빈`
   - fzf-astilectron bind successed on macOS _by_ `김홍빈`
@@ -90,8 +90,8 @@
   - Get activate GUI buttons(works properly)
 ### Commit
 - [`master`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/master)
-  - Merge pull request #8 from 19-1-skku-oss/add_minicolors _by_ `민세원`
-  - Merge pull request #11 from 19-1-skku-oss/gui_skeleton_mac _by_ `박경연`
+  - Merge pull request [#8](https://github.com/19-1-skku-oss/2019-1-OSS-L5/pull/8) from 19-1-skku-oss/add_minicolors _by_ `민세원`
+  - Merge pull request [#11](https://github.com/19-1-skku-oss/2019-1-OSS-L5/pull/11) from 19-1-skku-oss/gui_skeleton_mac _by_ `박경연`
 - [`gui_skeleton_mac`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gui_skeleton_mac) **_>> merged (Jun 9)_**
   - Bundler testing _by_ `김홍빈`
   - Modified introducing team member _by_ `박경연`
@@ -152,16 +152,40 @@
 - Organize `branch`
 - Prepare presentation
 ### Commit
+- [`master`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/master)
+  - Merge pull request [#12](https://github.com/19-1-skku-oss/2019-1-OSS-L5/pull/12) from 19-1-skku-oss/apply_function _by_ `박경연`
+  - Merge pull request [#14](https://github.com/19-1-skku-oss/2019-1-OSS-L5/pull/14) from 19-1-skku-oss/change_buttons _by_ `민세원`
+  - Merge pull request [#15](https://github.com/19-1-skku-oss/2019-1-OSS-L5/pull/15) from 19-1-skku-oss/hotfix/fix_parse_error _by_ `민세원`
+  - Merge pull request [#16](https://github.com/19-1-skku-oss/2019-1-OSS-L5/pull/16) from 19-1-skku-oss/environ_var _by_ `김홍빈`
+  - Update README.md _by_ `박경연`
+  - Add pictures for README _by_ `박경연`
+- [`apply_function`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/commits/apply_function) **_>> merged (Jun 11)_**
+- [`change_bottons`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/commits/change_buttons) **_>> merged (Jun 11)_**
+  - Replace copy button to reset button _by_ `민세원`
+  - Replace hard typing to defaultValue for maintenance and change the id… _by_ `민세원` 
+  - Fix color unchanging problem of each form-control block when reset _by_ `민세원`
+  - Add a popover action on reset button _by_ `민세원`
+  - Change the style of right bottom buttons _by_ `민세원`
+  - Refactoring view resources _by_ `민세원`
+- [`hotfix/fix_parse_error`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/commits/hotfix/fix_parse_error) **_>> merged (Jun 11)_**
+  - Hotfix the parsing error of color options _by_ `민세원`
+- [`environ_var`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/commits/environ_var) **_>> merged (Jun 11)_**
+  - color theme 중 fg, bg, hl만 적용되는 버그 fix _by_ `김홍빈`
+  - ./ColorConfig 파일 생성 경로 변경 _by_ `김홍빈`
+  - Add fzf_linux binary file _by_ `박경연`
+  - 환경변수 설정 방법 변경, 버그 fix _by_ `김홍빈`
+  - 반복된 코드 snippet을 함수(ReadColorConfig)로 분리 _by_ `김홍빈`
 ### Created Issues
+- [Change the features on html view](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/13) _by_ `민세원`
 ### README
 - Update [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/master/README.md) _by_ `박경연`
 ### Wiki
 - Update wiki page for [History](https://github.com/19-1-skku-oss/2019-1-OSS-L5/wiki/History) _by_ `박경연`
 - Update wiki page for [Role](https://github.com/19-1-skku-oss/2019-1-OSS-L5/wiki/Role) _by_ `김홍빈` `민세원` `박경연`
 ### Static Page
-- Modified post [Introduction](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/05/28/introduction.html)
-- Add post [fzf - Color Schemes added](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/06/04/new-schemes.html)
-- Add post [fzf - Color Picker GUI](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/06/11/color-picker-gui.html)
+- Modified post [Introduction](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/05/28/introduction.html) _by_ `박경연`
+- Add post [fzf - Color Schemes added](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/06/04/new-schemes.html) _by_ `박경연`
+- Add post [fzf - Color Picker GUI](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/06/11/color-picker-gui.html) _by_ `박경연`
 
 ***
 _This document is edited by `박경연`_

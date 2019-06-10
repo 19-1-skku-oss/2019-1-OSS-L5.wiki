@@ -3,7 +3,9 @@
 - 
 
 ### 김홍빈(팀원) _ [HongBeenKim](https://github.com/HongBeenKim)
-- 
+- go언어에서 사용할 수 있는 GUI 툴 조사, 제시 (go-astilectron)
+- go-astilectron 사용 방법, fzf와 접목하는 방법 연구
+- GUI 프로세스로부터 전달받은 color code message를 파싱해서 fzf에 적용하는 기능 구현
 
 ### 민세원(팀원) _ [minSW](https://github.com/minSW)
 - 주제 및 프로젝트 기여 아이디어 제시 : "**fzf** 서브 프로젝트 개념의 *Color Scheme Maker* 제작"

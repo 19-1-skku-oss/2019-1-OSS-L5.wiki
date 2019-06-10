@@ -14,3 +14,6 @@
 
 ### 이영우(팀원) _ [duddn311](https://github.com/duddn311)
 -
+
+***
+_This document is edited by `김홍빈` `민세원` `박경연` `이영우`_

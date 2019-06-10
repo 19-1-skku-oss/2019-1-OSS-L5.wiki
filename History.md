@@ -18,7 +18,7 @@
 - Create and update [README](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/master/README.md)
 - Make our [static page](https://19-1-skku-oss.github.io/2019-1-OSS-L5/)
 ### Commit
-- [master](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/master)
+- [`master`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/master)
   - Create README.md _by_ `박경연`
   - Update README.md _by_ `김홍빈` `민세원` `박경연` `이영우`
   - Clone fzf _by_ `박경연`
@@ -34,7 +34,7 @@
 - Test the original project
 - Understand structure and code of the project
 ### Commit
-- [gh_pages](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gh-pages)
+- [`gh_pages`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gh-pages)
   - Change the jekyll theme _by_ `민세원`
   - Post the introduction of team _by_ `민세원`
 ### Static Page
@@ -59,20 +59,22 @@
 - Add a example(calculator) on Mac using go-astilectron-bundler
 - Add new color scheme
 ### Commit
-- [master](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/master)
+- [`master`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/master)
   - Add picture _by_ `박경연`
   - Update tui.go _by_ `박경연`
   - Merge pull request #4 from 19-1-skku-oss/new_scheme _by_ `박경연`
-- [gui_skeleton_mac](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gui_skeleton_mac)
+- [`gui_skeleton_mac`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gui_skeleton_mac)
   - Add gitignore _by_ `김홍빈`
   - fzf-astilectron bind successed on macOS _by_ `김홍빈`
   - Error fixing: fzf-astilectron binding _by_ `김홍빈`
-- [gh_pages](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gh-pages)
+- [`gh_pages`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gh-pages)
   - Remove fzf submodule _by_ `민세원`
   - Upload a color scheme post _by_ `민세원`
-- [new_scheme](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/new_scheme) **_>> merged_**
+- [`new_scheme`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/new_scheme) **_>> merged (Jun 4)_**
   - Add picture _by_ `박경연`
   - Update tui.go _by_ `박경연`
+- [`add_minicolor`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/add_minicolors)
+  - Apply jquery minicolor plugin to make gui html _by_ `민세원`
 ### Created Issues
 - [add new color](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/1) _by_ `박경연`
 - [Implement the 'github.io' static page for project](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/2) _by_ `민세원`
@@ -93,11 +95,45 @@
   - Connect html and astilectron
   - Get activate GUI buttons(works properly)
 ### Commit
-- [master](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/master)
-- [gui_skeleton_mac](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gui_skeleton_mac) **_>> merged_**
-- [add_minicolor](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/add_minicolors) **_>> merged_**
-- [bind_gui](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/bind_gui)
-- [apply_function](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/apply_function)
+- [`master`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/master)
+- [`gui_skeleton_mac`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gui_skeleton_mac) **_>> merged (Jun 9)_**
+  - Bundler testing _by_ `김홍빈`
+  - Modified introducing team member _by_ `박경연`
+  - Merge pull request #8 from 19-1-skku-oss/add_minicolors _by_ `민세원`
+  - Fix html to jquery works well _by_ `박경연`
+  - Update index.html _by_ `박경연`
+  - Fix size of color picker _by_ `박경연`
+  - connect html and astilectron _by_ `박경연`
+  - Add icons _by_ `박경연`
+  - Update colorpicker.go _by_ `박경연`
+  - Merge branch 'master' into gui_skeleton_mac _by_ `박경연`
+- [`add_minicolor`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/add_minicolors) **_>> merged (Jun 9)_**
+  - Modified some structure _by_ `박경연`
+  - Implement dynamic code generation _by_ `민세원`
+  - Implement dynamic privew _by_ `민세원`
+  - Apply the default theme as monokai _by_ `민세원`
+  - Support the color code '-1' option _by_ `민세원`
+  - Replace title block to top navbar _by_ `민세원`
+  - Add buttons to set default and copy the code _by_ `민세원`
+  - Beautify resource code _by_ `민세원`
+  - Move the resource directory path _by_ `민세원`
+  - Rename resource to resources _by_ `민세원`
+  - Fix the static resource link problem _by_ `민세원`
+- [`bind_gui`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/bind_gui)
+  - 필요한 파일 추가 _by_ `김홍빈`
+  - options.go에 gui 창 켜는 옵션 파싱 기능 추가 _by_ `김홍빈`
+  - 의존성 정보 파일 추가 _by_ `김홍빈`
+  - gui 기능을 담고 있는 go 파일 추가 _by_ `김홍빈`
+  - message 처리하는 코드(message.go) 추가 _by_ `김홍빈`
+- [`apply_function`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/apply_function)
+  - index.js 파일의 applyToFzf 함수 구현 _by_ `김홍빈`
+  - message.go 에서 message handler 구현 _by_ `김홍빈`
+  - .ColorConfig 파일 열어서 color theme 적용하는 코드 구현 _by_ `김홍빈`
+  - 불필요한 코드 및 주석 제거 _by_ `김홍빈`
+  - index.js로부터 받은 메시지를 파싱하는 방법 변경 _by_ `김홍빈`
+  - apply 버튼 누르자마자 적용되도록 수정 _by_ `김홍빈`
+  - Update index.js _by_ `박경연`
+  - GUI 창의 왼쪽 위에 나타나는 Submenu 항목 삭제 _by_ `김홍빈`
 ### Created Issues
 - [Modified some structure of html color picker(branch: add-minicolors)](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/6) _by_ `박경연`
 - [Implement view of fzf color picker gui](https://github.com/19-1-skku-oss/2019-1-OSS-L5/issues/7) _by_ `민세원`
@@ -106,8 +142,8 @@
 ### README
 - Update README _by_ `박경연`
 ### Wiki
-- Make and update wiki page for [History](https://github.com/19-1-skku-oss/2019-1-OSS-L5/wiki/History) _by_ `민세원` `박경연`
-- Make and update wiki page for [Role](https://github.com/19-1-skku-oss/2019-1-OSS-L5/wiki/Role) _by_ `박경연`
+- Make and update wiki page for [History](https://github.com/19-1-skku-oss/2019-1-OSS-L5/wiki/History) _by_ `박경연`
+- Make and update wiki page for [Role](https://github.com/19-1-skku-oss/2019-1-OSS-L5/wiki/Role) _by_ `민세원` `박경연`
 
 
 ## Jun 10 - Jun 12

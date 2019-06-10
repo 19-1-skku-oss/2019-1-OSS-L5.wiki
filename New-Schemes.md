@@ -80,3 +80,6 @@ export FZF_DEFAULT_OPTS='
   --color info:97,prompt:97,spinner:97,pointer:180,marker:180
 '
 ```
+
+***
+_This document is edited by `박경연`_

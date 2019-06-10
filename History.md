@@ -1,15 +1,5 @@
 # History of the project
 
-### Main Activity
-### Commit
-### Created Issues
-### README
-### Wiki
-### Static Page
-이 순서로 작성해 주세요!
-
-***
-
 ## May 7 - May 21
 ### Main Activity
 - Decide project: [fzf](https://github.com/junegunn/fzf)
@@ -27,6 +17,7 @@
 ### Static Page
 - Make our static page _by_ `박경연`
 
+<br/>
 
 ## May 22 - May 28
 ### Main Activity
@@ -41,6 +32,7 @@
 - Change the jekyll theme _by_ `민세원`
 - Post the [introduce of team](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/05/28/introduction.html) _by_ `민세원`
 
+<br/>
 
 ## May 29 - May 31
 ### Main Activity
@@ -53,6 +45,7 @@
 - Apply the simple small logo on top _by_ `민세원`
 - Remove overlay _by_ `민세원`
 
+<br/>
 
 ## Jun 1 - Jun 4
 ### Main Activity
@@ -87,6 +80,7 @@
 - Remove fzf submodule _by_ `민세원`
 - Upload a [color scheme post](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/06/04/color-schemes.html) _by_ `민세원`
 
+<br/>
 
 ## Jun 5 - Jun 9
 ### Main Activity
@@ -145,5 +139,16 @@
 - Make and update wiki page for [History](https://github.com/19-1-skku-oss/2019-1-OSS-L5/wiki/History) _by_ `박경연`
 - Make and update wiki page for [Role](https://github.com/19-1-skku-oss/2019-1-OSS-L5/wiki/Role) _by_ `민세원` `박경연`
 
+<br/>
 
-## Jun 10 - Jun 12
+## Jun 10 - Jun 11
+### Main Activity
+### Commit
+### Created Issues
+### README
+### Wiki
+### Static Page
+
+
+***
+_This document is edited by `박경연`_

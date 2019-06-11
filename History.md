@@ -159,6 +159,11 @@
   - Merge pull request [#16](https://github.com/19-1-skku-oss/2019-1-OSS-L5/pull/16) from 19-1-skku-oss/environ_var _by_ `김홍빈`
   - Update README.md _by_ `박경연`
   - Add pictures for README _by_ `박경연`
+- [`gh_pages`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gh-pages)
+  - Modified post [Introduction](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/05/28/introduction.html) _by_ `박경연`
+  - Add post [fzf - Color Schemes added](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/06/04/new-schemes.html) _by_ `박경연`
+  - Add post [fzf - Color Picker GUI](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/06/11/color-picker-gui.html) _by_ `박경연`
+  - Update README of static page _by_ `박경연`
 - [`apply_function`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/commits/apply_function) **_>> merged (Jun 11)_**
 - [`change_bottons`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/commits/change_buttons) **_>> merged (Jun 11)_**
   - Replace copy button to reset button _by_ `민세원`

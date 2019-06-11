@@ -193,6 +193,7 @@
 - Modified post [Introduction](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/05/28/introduction.html) _by_ `박경연`
 - Add post [fzf - Color Schemes added](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/06/04/new-schemes.html) _by_ `박경연`
 - Add post [fzf - Color Picker GUI](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/06/11/color-picker-gui.html) _by_ `박경연`
+- Add post [fzf - Web Color Picker](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/06/11/color-picker-web.html) _by_ `민세원`
 
 ***
 _This document is edited by `박경연`_

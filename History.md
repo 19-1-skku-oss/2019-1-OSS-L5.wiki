@@ -37,7 +37,7 @@
 ## May 29 - May 31
 ### Main Activity
 - Study about how to implement GUI with Go Lang
-- Make color picker GUI
+- Study about how to make color picker GUI
 ### Static Page
 - Change the configuration _by_ `민세원`
 - Remove unnecessary page _by_ `민세원`
@@ -86,7 +86,7 @@
 ### Main Activity
 - Add Color picker on Mac, Ubuntu
   - Make Color picker using html
-  - Connect html and astilectron
+  - Connect html and GoLang with astilectron
   - Get activate GUI buttons(works properly)
 ### Commit
 - [`master`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/master)
@@ -145,6 +145,7 @@
 
 ## Jun 10 - Jun 11
 ### Main Activity
+- Modify some GUI of Color Picker
 - Modify environment variable to execute everywhere
 - Organize [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-L5/blob/master/README.md)
 - Organize [Wiki](https://github.com/19-1-skku-oss/2019-1-OSS-L5/wiki)

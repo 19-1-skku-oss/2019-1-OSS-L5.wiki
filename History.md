@@ -160,6 +160,7 @@
   - Merge pull request [#16](https://github.com/19-1-skku-oss/2019-1-OSS-L5/pull/16) from 19-1-skku-oss/environ_var _by_ `김홍빈`
   - Update README.md _by_ `박경연`
   - Add pictures for README _by_ `박경연`
+  - Merge pull request [#17](https://github.com/19-1-skku-oss/2019-1-OSS-L5/commit/7ab083095bd70dde4c4197bf2d66622401849c3d) from 19-1-skku-oss/add-license-1 _by_ `민세원`
 - [`gh_pages`](https://github.com/19-1-skku-oss/2019-1-OSS-L5/tree/gh-pages)
   - Modified post [Introduction](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/05/28/introduction.html) _by_ `박경연`
   - Add post [fzf - Color Schemes added](https://19-1-skku-oss.github.io/2019-1-OSS-L5/project/2019/06/04/new-schemes.html) _by_ `박경연`
